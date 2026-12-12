@@ -1,5 +1,156 @@
 <!DOCTYPE html>
 <html lang="vi">
-<head><meta charset="utf-8"><title>Chia tiền nhóm đi chơi</title></head>
-<body><h1>Chia tiền nhóm đi chơi</h1><p>Trang live (sẽ trỏ tới prototype ở Tuần 5).</p></body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chia tiền nhóm đi chơi · Knowledge Hub</title>
+<meta name="claude:search" content="Trang tổng quan một dự án UX 6 tuần về chia tiền nhóm đi chơi, viết bằng tiếng Việt. Gồm hero, mục đích, tiến độ sáu tuần, cấu trúc folder và nguyên tắc nghiên cứu. Giao diện một cột, có thanh điều hướng neo, giống một knowledge hub hoặc project report.">
+<style>
+:root{--bg:#faf8f4;--ink:#1f2a24;--muted:#5d6a62;--line:#e4dfd5;--card:#fff;--accent:#1f7a5a;--accent-soft:#e3f2ec;--warn:#b7791f;--warn-soft:#fbf1dc}
+@media (prefers-color-scheme:dark){:root{--bg:#141a17;--ink:#eef2ee;--muted:#9fb0a6;--line:#27322c;--card:#1b231f;--accent:#5fcfa2;--accent-soft:#1d3329;--warn:#e6b45a;--warn-soft:#3a2f17}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--card);padding:8px 12px;z-index:9}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .in{max-width:880px;margin:auto;padding:12px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .brand{font-weight:700;margin-right:auto}
+nav a{text-decoration:none;color:var(--muted);font-size:15px}
+nav a:hover{color:var(--accent)}
+main{max-width:880px;margin:auto;padding:0 20px 80px}
+.hero{padding:64px 0 40px}
+.tag{display:inline-block;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:99px;font-weight:600}
+h1{font-size:clamp(36px,7vw,60px);line-height:1.08;margin:18px 0 16px;letter-spacing:-.02em}
+.lead{font-size:20px;color:var(--muted);max-width:640px;margin:0}
+.progress{margin-top:28px;max-width:420px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:8%}
+.progress small{color:var(--muted)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.num{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.06em}
+h2{font-size:30px;margin:6px 0 14px;letter-spacing:-.01em}
+h3{font-size:19px;margin:28px 0 10px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card b{display:block;margin-bottom:4px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.weeks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.weeks li{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.wk{font-weight:800;font-size:22px;color:var(--accent)}
+.weeks b{display:block}
+.weeks span.d{color:var(--muted);font-size:15px}
+.st{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;white-space:nowrap;background:var(--line);color:var(--muted)}
+.st.now{background:var(--warn-soft);color:var(--warn)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;overflow:auto;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace}
+code{font:0.9em ui-monospace,Menlo,Consolas,monospace;background:var(--accent-soft);padding:1px 6px;border-radius:6px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--accent-soft);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+tr:last-child td{border-bottom:0}
+ul.clean{padding-left:20px}
+ul.clean li{margin:6px 0}
+footer{color:var(--muted);font-size:14px;padding:30px 0;border-top:1px solid var(--line)}
+@media (max-width:560px){.weeks li{grid-template-columns:34px 1fr}.weeks li .st{grid-column:2;justify-self:start}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua điều hướng</a>
+<nav><div class="in">
+<span class="brand">Knowledge Hub</span>
+<a href="#overview">Tổng quan</a>
+<a href="#purpose">Mục đích</a>
+<a href="#journey">Hành trình</a>
+<a href="#structure">Cấu trúc</a>
+<a href="#research">Nghiên cứu</a>
+</div></nav>
+
+<main id="main">
+<header class="hero" id="overview">
+<span class="tag">Dự án UX 6 tuần</span>
+<h1>Chia tiền nhóm đi chơi.</h1>
+<p class="lead">Ghi chi tiêu ngay lúc phát sinh, chia tiền minh bạch và chốt nợ một lần ở cuối chuyến, để cả nhóm giữ được không khí của chuyến đi.</p>
+<div class="progress">
+<div class="bar"><i></i></div>
+<small>Tuần 1 / 6 · đang dựng nền tảng</small>
+</div>
+</header>
+
+<section id="purpose">
+<div class="num">01 · MỤC ĐÍCH</div>
+<h2>Sản phẩm cần làm được gì</h2>
+<p>Khi cả nhóm đi chơi chung, mỗi người ứng tiền một ít cho ăn uống, xe, phòng nghỉ và vé nhưng hiếm khi ai ghi lại. Cuối chuyến, việc tính ai đã trả gì và ai còn nợ ai mất nhiều thời gian và dễ gây bất đồng. Dự án tìm một cách làm đơn giản, dễ dùng khi đang đi và giữ được sự riêng tư của từng người.</p>
+<h3>Dành cho ai</h3>
+<div class="grid">
+<div class="card"><b>Người giữ sổ</b><p>Cuối chuyến phải tính ai nợ ai. Muốn thấy kết quả rõ ràng và chốt tiền một lần.</p></div>
+<div class="card"><b>Thành viên</b><p>Muốn biết phần mình phải trả mà không lộ chi tiêu cá nhân và không phải xem hết chi tiêu của người khác.</p></div>
+</div>
+<h3>Bốn tình huống chính</h3>
+<div class="grid">
+<div class="card"><b>Ghi nhanh</b><p>Ứng tiền taxi lúc nửa đêm, ghi lại trong vài giây để không quên.</p></div>
+<div class="card"><b>Chia theo món</b><p>Mỗi người gọi một món, chia đúng để không ai trả phần của người khác.</p></div>
+<div class="card"><b>Chốt nợ</b><p>Về đến nhà thấy ai còn nợ ai, chuyển tiền một lần là xong.</p></div>
+<div class="card"><b>Riêng tư</b><p>Mỗi người xem được phần của mình mà không lộ phần của người khác.</p></div>
+</div>
+<p style="color:var(--muted);font-size:15px;margin-top:18px">Nhóm người dùng và các giả định trên là bản nháp Tuần 1, sẽ được kiểm chứng bằng phỏng vấn ở Tuần 2.</p>
+</section>
+
+<section id="journey">
+<div class="num">02 · HÀNH TRÌNH</div>
+<h2>Sáu tuần, một project</h2>
+<p>Mỗi tuần có một folder riêng và mỗi bước là một file. Tiến độ tính theo tuần: tuần xong tính một, tuần đang làm tính một nửa.</p>
+<ol class="weeks">
+<li><span class="wk">1</span><div><b>Context</b><span class="d">Brief, product draft, data rules, skill và agent, trang live.</span></div><span class="st now">Đang làm</span></li>
+<li><span class="wk">2</span><div><b>Empathize</b><span class="d">Nguyên tắc, business question, phỏng vấn 2 đến 3 người, insight có source ID.</span></div><span class="st">Chưa bắt đầu</span></li>
+<li><span class="wk">3</span><div><b>Define</b><span class="d">Persona, journey map từ lúc ứng tiền đến lúc chốt tiền, opportunity, problem brief.</span></div><span class="st">Chưa bắt đầu</span></li>
+<li><span class="wk">4</span><div><b>Ideate</b><span class="d">Ít nhất ba solution, hai concept khác giả định, quyết định chọn hướng, user flow 5 đến 7 màn hình.</span></div><span class="st">Chưa bắt đầu</span></li>
+<li><span class="wk">5</span><div><b>Prototype</b><span class="d">Prototype chạy trên trình duyệt, design system tối thiểu, rules file.</span></div><span class="st">Chưa bắt đầu</span></li>
+<li><span class="wk">6</span><div><b>Test</b><span class="d">Audit cùng AI, test với 3 đến 5 người thật, sửa đúng layer, đóng gói handoff.</span></div><span class="st">Chưa bắt đầu</span></li>
+</ol>
+</section>
+
+<section id="structure">
+<div class="num">03 · CẤU TRÚC</div>
+<h2>Folder project</h2>
+<p>Đọc theo thứ tự từ 00 đến 05 để theo dõi cách sản phẩm hình thành.</p>
+<pre>project-demo/
+├── README.md
+├── CLAUDE.md          rules cho AI
+├── index.html         trang live
+├── 00-foundation/     Tuần 1: product draft, data rules
+├── 01-discover/       Tuần 2: phỏng vấn, insight
+├── 02-research/       Tuần 3: persona, journey map, problem brief
+├── 03-explore/        Tuần 4: solution, concept, user flow
+├── 04-prototype/      Tuần 5: design system, prototype
+├── 05-test/           Tuần 6: audit, test, findings
+└── handoff/           gói bàn giao</pre>
+<table>
+<tr><th>Muốn</th><th>Đọc</th></tr>
+<tr><td>Hiểu sản phẩm</td><td><code>00-foundation/product-draft.md</code></td></tr>
+<tr><td>Biết vì sao chọn hướng này</td><td><code>03-explore/decision.md</code>, rồi lần theo source ID về <code>01-discover/</code></td></tr>
+<tr><td>Thử sản phẩm</td><td><code>04-prototype/app/index.html</code> (từ Tuần 5)</td></tr>
+<tr><td>Triển khai</td><td><code>handoff/overview.md</code></td></tr>
+</table>
+</section>
+
+<section id="research">
+<div class="num">04 · NGHIÊN CỨU</div>
+<h2>Bằng chứng, truy về nguồn</h2>
+<p>Mỗi insight trích mã phỏng vấn như <code>[P01]</code>, mỗi phát hiện khi test trích mã buổi test như <code>[T01]</code>. Nhờ vậy bạn có thể lần từ kết luận về đúng lời người dùng đã nói.</p>
+<h3>Riêng tư trước hết</h3>
+<ul class="clean">
+<li>Người tham gia chỉ được nhận diện bằng mã, không dùng tên thật.</li>
+<li>Bản ghi âm và transcript gốc không đưa lên site.</li>
+<li>Không có thông tin cá nhân hay ngân hàng trên trang này.</li>
+</ul>
+<h3>Quy ước</h3>
+<ul class="clean">
+<li>Điều chưa kiểm chứng được đánh dấu <code>[to confirm]</code>.</li>
+<li>Dữ liệu mẫu trong prototype là dữ liệu giả.</li>
+</ul>
+</section>
+
+<footer>Chia tiền nhóm đi chơi · UX Level Up · Cập nhật Tuần 1</footer>
+</main>
+</body>
 </html>
