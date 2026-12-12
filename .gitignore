@@ -1,0 +1,14 @@
+# Ngày tạo: 2026-12-13 · Người làm: Tracey (Claude hỗ trợ)
+# Những file/folder dưới đây KHÔNG được đưa lên GitHub (repo public).
+
+# Dữ liệu phỏng vấn thô (ghi âm, bản gỡ băng chưa ẩn danh)
+raw/
+*.mp3
+*.m4a
+*.wav
+
+# Bí mật (token, mật khẩu, khoá API)
+.env
+
+# File ẩn macOS tự tạo
+.DS_Store
