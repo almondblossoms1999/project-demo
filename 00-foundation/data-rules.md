@@ -6,7 +6,8 @@
 
 - Khoản chi: số tiền, ai trả, trả cho việc gì, thời điểm, và những ai tham gia khoản đó.
 - Tên hiển thị của từng thành viên trong chuyến đi (không cần email hay số điện thoại để bắt đầu).
-- Không thu thập vị trí, danh bạ hay thông tin tài khoản ngân hàng.
+- Không thu thập vị trí hay danh bạ.
+- Không được thu thập và lưu giữ thông tin ngân hàng.
 
 ## Ai được xem gì
 
