@@ -25,7 +25,7 @@ h1{font-size:clamp(36px,7vw,60px);line-height:1.08;margin:18px 0 16px;letter-spa
 .lead{font-size:20px;color:var(--muted);max-width:640px;margin:0}
 .progress{margin-top:28px;max-width:420px}
 .bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--accent);width:8%}
+.bar i{display:block;height:100%;background:var(--accent);width:42%}
 .progress small{color:var(--muted)}
 section{padding:44px 0;border-top:1px solid var(--line)}
 .num{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.06em}
@@ -42,6 +42,7 @@ h3{font-size:19px;margin:28px 0 10px}
 .weeks span.d{color:var(--muted);font-size:15px}
 .st{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;white-space:nowrap;background:var(--line);color:var(--muted)}
 .st.now{background:var(--warn-soft);color:var(--warn)}
+.st.done{background:var(--accent-soft);color:var(--accent)}
 pre{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;overflow:auto;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace}
 code{font:0.9em ui-monospace,Menlo,Consolas,monospace;background:var(--accent-soft);padding:1px 6px;border-radius:6px}
 table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -72,7 +73,7 @@ footer{color:var(--muted);font-size:14px;padding:30px 0;border-top:1px solid var
 <p class="lead">Ghi chi tiêu ngay lúc phát sinh, chia tiền minh bạch và chốt nợ một lần ở cuối chuyến, để cả nhóm giữ được không khí của chuyến đi.</p>
 <div class="progress">
 <div class="bar"><i></i></div>
-<small>Tuần 1 / 6 · đang dựng nền tảng</small>
+<small>Tuần 3 / 6 · đang định nghĩa vấn đề</small>
 </div>
 </header>
 
@@ -92,7 +93,7 @@ footer{color:var(--muted);font-size:14px;padding:30px 0;border-top:1px solid var
 <div class="card"><b>Chốt nợ</b><p>Về đến nhà thấy ai còn nợ ai, chuyển tiền một lần là xong.</p></div>
 <div class="card"><b>Riêng tư</b><p>Mỗi người xem được phần của mình mà không lộ phần của người khác.</p></div>
 </div>
-<p style="color:var(--muted);font-size:15px;margin-top:18px">Nhóm người dùng và các giả định trên là bản nháp Tuần 1, sẽ được kiểm chứng bằng phỏng vấn ở Tuần 2.</p>
+<p style="color:var(--muted);font-size:15px;margin-top:18px">Nhóm người dùng và các giả định trên là bản nháp Tuần 1, đang được đối chiếu với phỏng vấn ở Tuần 2.</p>
 </section>
 
 <section id="journey">
@@ -100,9 +101,9 @@ footer{color:var(--muted);font-size:14px;padding:30px 0;border-top:1px solid var
 <h2>Sáu tuần, một project</h2>
 <p>Mỗi tuần có một folder riêng và mỗi bước là một file. Tiến độ tính theo tuần: tuần xong tính một, tuần đang làm tính một nửa.</p>
 <ol class="weeks">
-<li><span class="wk">1</span><div><b>Context</b><span class="d">Brief, product draft, data rules, skill và agent, trang live.</span></div><span class="st now">Đang làm</span></li>
-<li><span class="wk">2</span><div><b>Empathize</b><span class="d">Nguyên tắc, business question, phỏng vấn 2 đến 3 người, insight có source ID.</span></div><span class="st">Chưa bắt đầu</span></li>
-<li><span class="wk">3</span><div><b>Define</b><span class="d">Persona, journey map từ lúc ứng tiền đến lúc chốt tiền, opportunity, problem brief.</span></div><span class="st">Chưa bắt đầu</span></li>
+<li><span class="wk">1</span><div><b>Context</b><span class="d">Brief, product draft, data rules, skill và agent, trang live.</span></div><span class="st done">Xong</span></li>
+<li><span class="wk">2</span><div><b>Empathize</b><span class="d">Nguyên tắc, business question, phỏng vấn 2 đến 3 người, insight có source ID. Đã có: desk research, research question, assumption map, scope, interview plan và ghi chú 3 phỏng vấn (P01 đến P03). Chưa có: nguyên tắc, insight.</span></div><span class="st done">Xong</span></li>
+<li><span class="wk">3</span><div><b>Define</b><span class="d">Persona, journey map từ lúc ứng tiền đến lúc chốt tiền, opportunity, problem brief. Mới tạo file, chưa có nội dung.</span></div><span class="st now">Đang làm</span></li>
 <li><span class="wk">4</span><div><b>Ideate</b><span class="d">Ít nhất ba solution, hai concept khác giả định, quyết định chọn hướng, user flow 5 đến 7 màn hình.</span></div><span class="st">Chưa bắt đầu</span></li>
 <li><span class="wk">5</span><div><b>Prototype</b><span class="d">Prototype chạy trên trình duyệt, design system tối thiểu, rules file.</span></div><span class="st">Chưa bắt đầu</span></li>
 <li><span class="wk">6</span><div><b>Test</b><span class="d">Audit cùng AI, test với 3 đến 5 người thật, sửa đúng layer, đóng gói handoff.</span></div><span class="st">Chưa bắt đầu</span></li>
@@ -150,7 +151,7 @@ footer{color:var(--muted);font-size:14px;padding:30px 0;border-top:1px solid var
 </ul>
 </section>
 
-<footer>Chia tiền nhóm đi chơi · UX Level Up · Cập nhật Tuần 1</footer>
+<footer>Chia tiền nhóm đi chơi · UX Level Up · Cập nhật Tuần 3</footer>
 </main>
 </body>
 </html>
