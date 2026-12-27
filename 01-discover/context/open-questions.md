@@ -1,6 +1,6 @@
 # Câu hỏi còn mở
 
-> Ngày: 2026-12-19 · Người làm: Claude, theo yêu cầu của Tracey · Nguồn: các mục `[to confirm]` trong `00-foundation/`, `01-discover/desk-research-chia-tien.md`
+> Ngày: 2026-12-19 · Người làm: Claude, theo yêu cầu của Tracey · Nguồn: các mục `[to confirm]` trong `00-foundation/`, `01-discover/desk-research/desk-research-chia-tien.md`
 > Khi một câu được trả lời: ghi câu trả lời và source ID (P01, T01...) vào đây, rồi cập nhật file nguồn.
 
 ## A. Quyết định của Tracey (không cần nghiên cứu)

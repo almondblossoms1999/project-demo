@@ -1,6 +1,6 @@
 # Sản phẩm
 
-> Ngày: 2026-12-19 · Người làm: Claude, theo yêu cầu của Tracey · Nguồn: `README.md`, `00-foundation/product-draft.md`, `01-discover/desk-research-chia-tien.md`
+> Ngày: 2026-12-19 · Người làm: Claude, theo yêu cầu của Tracey · Nguồn: `README.md`, `00-foundation/product-draft.md`, `01-discover/desk-research/desk-research-chia-tien.md`
 > Mọi nhận định ở đây là **giả định của Tuần 1**, chưa qua phỏng vấn.
 
 ## Vấn đề
@@ -33,7 +33,7 @@ Sẽ được kiểm chứng qua phỏng vấn (Tuần 2) và test (Tuần 6).
 
 ## Bối cảnh thị trường (từ desk research ngày 2026-12-17)
 
-Chi tiết và nguồn đầy đủ ở `01-discover/desk-research-chia-tien.md`. Độ tin cậy phần lớn là Medium hoặc Low.
+Chi tiết và nguồn đầy đủ ở `01-discover/desk-research/desk-research-chia-tien.md`. Độ tin cậy phần lớn là Medium hoặc Low.
 
 - Chia tiền đã có sẵn trong nơi người ta nhắn tin và chuyển tiền: Zalo "Chia tiền nhóm", MoMo (quỹ nhóm, chia hóa đơn), một số ngân hàng (MyVIB, Cake, Timo).
 - Có hai mô hình: **góp quỹ trước** (ví, ngân hàng) và **ứng trước, tính sau** (Splitwise, Tricount, Settle Up, TripUp, HappyTripNow, Chia Tiền). Project nhắm mô hình thứ hai.

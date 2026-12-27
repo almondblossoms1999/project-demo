@@ -9,7 +9,7 @@
 🎯 **Mục tiêu:** xem bằng chứng sẵn có về nhu cầu chia tiền khi đi chơi nhóm, để chuẩn bị phỏng vấn Tuần 2 và chọn hướng khác biệt.
 
 - **Bối cảnh thị trường:** chưa có số liệu Việt Nam về thói quen chia tiền khi đi chơi nhóm (N/A).
-- **Phạm vi đối thủ:** không làm lại. Dùng báo cáo ngày 2026-12-17 (`01-discover/desk-research-chia-tien.md`) [I03].
+- **Phạm vi đối thủ:** không làm lại. Dùng báo cáo ngày 2026-12-17 (`01-discover/desk-research/desk-research-chia-tien.md`) [I03].
 
 **Độ tin cậy chung: Low.** Các nguồn đã đọc được là bài tổng hợp, bài quảng bá và khảo sát không rõ phương pháp. Coi tất cả là giả thuyết cần kiểm chứng bằng phỏng vấn.
 
@@ -63,7 +63,7 @@ Không dùng nội dung hai thread này làm chủ đề.
 
 ## 2. Đối thủ
 
-Không có phát hiện mới đã kiểm chứng trong lần này. Xem báo cáo `01-discover/desk-research-chia-tien.md` [I03] cho đối thủ, tính năng, giá và giới hạn.
+Không có phát hiện mới đã kiểm chứng trong lần này. Xem báo cáo `01-discover/desk-research/desk-research-chia-tien.md` [I03] cho đối thủ, tính năng, giá và giới hạn.
 
 ## 3. Sum-up
 
@@ -86,4 +86,4 @@ Tất cả mở ngày 2026-12-19, trừ khi ghi khác.
 | D04 | Lấy tiền của ai trước? (đã đọc, không dùng, lạc đề) | voz.vn | 2023-02-07 | Diễn đàn | https://voz.vn/t/lay-tien-cua-ai-truoc.712017/ |
 | I01 | product-draft.md | Nội bộ | Tuần 1 | Nội bộ | 00-foundation/product-draft.md |
 | I02 | data-rules.md | Nội bộ | Tuần 1 | Nội bộ | 00-foundation/data-rules.md |
-| I03 | Desk research: đối thủ và thị trường Việt Nam cho sản phẩm chia tiền | Nội bộ | 2026-12-17 | Nội bộ | 01-discover/desk-research-chia-tien.md |
+| I03 | Desk research: đối thủ và thị trường Việt Nam cho sản phẩm chia tiền | Nội bộ | 2026-12-17 | Nội bộ | 01-discover/desk-research/desk-research-chia-tien.md |

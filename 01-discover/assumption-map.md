@@ -1,7 +1,7 @@
 # Assumption map (Tuần 2)
 
 > Ngày: 2026-12-19 · Người làm: Claude, theo yêu cầu của Tracey · **Bản nháp, chờ Tracey sửa và chọn lại top 3**
-> Evidence đối chiếu với `01-discover/context/` (nguồn gốc: `desk-research-chia-tien.md` [I03] và `context/desk-research.md`, mã D01 đến D04).
+> Evidence đối chiếu với `01-discover/context/` (nguồn gốc: `desk-research/desk-research-chia-tien.md` [I03] và `context/desk-research.md`, mã D01 đến D04).
 > Chưa có phỏng vấn nào, nên chưa có source ID P01. Độ tin cậy của mọi evidence đều Low đến Medium.
 
 ## Cách đọc

@@ -1,7 +1,7 @@
 # Interview plan (Tuần 2)
 
 > Ngày: 2026-12-23 · Người làm: Claude, theo yêu cầu của Tracey · **Bản nháp, chờ Tracey sửa**
-> Câu hỏi lấy từ `research-questions.md` (RQ1 đến RQ4). Chỉ hỏi chuyện đã xảy ra.
+> Câu hỏi lấy từ `../research-questions.md` (RQ1 đến RQ4). Chỉ hỏi chuyện đã xảy ra.
 > Thời lượng: 30 đến 40 phút.
 
 ## 0. Chọn người và kịch bản

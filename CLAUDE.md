@@ -17,7 +17,7 @@ Project 6 tuần: sản phẩm giúp nhóm bạn bè ghi chi tiêu lúc phát si
 - `data-rules.md` viết bằng lời của người dùng. AI chỉ gợi ý, không viết thay bản cuối.
 
 **`01-discover/`**
-- Mỗi người phỏng vấn một file `interviews/P01-notes.md`, `P02-notes.md`... Mã `P01` là source ID, không đổi sau khi đã dùng.
+- Mỗi người phỏng vấn một file `interviews/transcripts/P01-notes.md`, `P02-notes.md`... Mã `P01` là source ID, không đổi sau khi đã dùng.
 - Ghi chú phỏng vấn giữ lời người nói, ghi về những lần đã xảy ra. Không diễn giải trong file này.
 - Mỗi dòng trong `insights.md` phải có cột Source ID. Insight không có nguồn thì không ghi.
 - Câu hỏi nghiên cứu lấy từ mục 4 của context; câu hỏi phỏng vấn hỏi về chuyện đã xảy ra, không hỏi ý kiến chung chung.

@@ -7,6 +7,27 @@ Dựa trên mục 4 của context.md.
 > Mỗi câu gắn một assumption (xem `assumption-map.md`) và một quyết định. Câu hỏi không nhắc sẵn giải pháp.
 > Lưu ý: file `context.md` với mục 4 chưa tồn tại trong project (xem câu A3 trong `01-discover/context/open-questions.md`). Các câu dưới đây dựa trên assumption map và câu hỏi gợi ý trong desk research.
 
+## Business question
+
+**Khi nhóm bạn đi chơi vài ngày cùng nhau, chuyện tiền bạc từ lúc có người ứng tiền đến lúc nhóm chốt xong đang diễn ra thế nào, và chỗ nào làm người trong nhóm mất thời gian, ngại hoặc bất đồng?**
+
+Câu hỏi này không nhắc sẵn một giải pháp (app, tính năng, cách chia). Nó chỉ hỏi về chuyện đang xảy ra.
+
+### Outcome và metric (assumed)
+
+Chưa gặp được business, nên phần này là **giả định**.
+
+| Mục | Giả định | Ai cần xác nhận |
+|---|---|---|
+| Outcome | Nhóm chốt xong tiền ngay sau chuyến đi mà không ai phải đòi hay nhắc nhiều lần, và không ai thấy khó chịu. | Tracey (chủ project) [to confirm] |
+| Metric 1 | Thời gian từ lúc về đến lúc chốt xong tiền của cả nhóm. | Tracey [to confirm] |
+| Metric 2 | Số lần phải nhắn nhắc để lấy lại tiền. | Tracey [to confirm] |
+| Metric 3 | Tỷ lệ chuyến mà cả nhóm đều đồng ý với số tiền cuối. | Tracey [to confirm] |
+
+Chưa có baseline cho metric nào. Lấy baseline từ phỏng vấn (RQ2).
+
+## Research questions
+
 | # | Research question | Assumption | Quyết định mà câu trả lời phục vụ |
 |---|---|---|---|
 | RQ1 | Ở chuyến gần nhất, các khoản ứng tiền được ghi lúc nào, bằng cách nào, và khoản nào bị ghi muộn hoặc bỏ sót, vì sao? | A2 | Có làm "ghi nhanh trong vài giây" thành job ưu tiên không, hay vấn đề nằm ở chỗ khác (quên, không ai nhận làm, không thấy cần). |
@@ -16,7 +37,7 @@ Dựa trên mục 4 của context.md.
 
 ## Câu hỏi phỏng vấn gợi ý cho từng RQ
 
-Hỏi chuyện đã xảy ra. Viết nháp đầy đủ ở `interview-plan.md` (bước sau).
+Hỏi chuyện đã xảy ra. Viết nháp đầy đủ ở `interviews/interview-plan.md` (bước sau).
 
 - RQ1: "Kể lại một khoản bạn hoặc người khác ứng ở chuyến gần nhất. Khoản đó được ghi lúc nào, bằng cách nào? Kể về một lần ghi muộn hoặc sót."
 - RQ2: "Chuyến đi kết thúc rồi thì chuyện gì xảy ra? Kể từng bước đến khi người cuối cùng trả xong."

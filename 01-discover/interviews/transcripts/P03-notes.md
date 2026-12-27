@@ -1,20 +1,12 @@
 # P03 – Ghi chú phỏng vấn
 
-**Type:** Raw Sources
-
-**Written by:** AI
-
-**Depends on:** `01-discover/interview-plan.md` (kịch bản A)
-
-**Created:** 23/12/2026
-
----
-
 - **Mã:** P03 (ẩn danh)
 - **Ngày:** 23/12/2026
-- **Vai trò trong nhóm:** người tính tiền (chuyến Đà Lạt)
+- **Type:** Raw Sources
+- **Written by:** AI
+- **Kịch bản:** A, người tính tiền (`../interview-plan.md`)
 - **Loại nhóm:** bạn bè
-- **Chuyến đi được nhắc tới:** Đà Lạt, 7 người (số người thay đổi theo ngày), tháng 8/2026
+- **Chuyến đi:** Đà Lạt, 7 người (số người thay đổi theo ngày), tháng 8/2026
 
 ## Recap interview
 
@@ -24,13 +16,7 @@
 - Người tổng kết kéo lại toàn bộ group chat, gõ tay từng món vào Excel.
 - Khoản nào ai không tham gia thì tô xám.
 
-## Tài liệu tham chiếu
-
-**Hình 1.** Bảng tổng kết chi tiêu chuyến Đà Lạt (đã ẩn danh). Ô xám là người không tham gia khoản đó.
-
-![Bảng tổng kết chi tiêu chuyến Đà Lạt](attachments/P03-bang-chi-tieu.png)
-
-## Ghi chú gốc
+## Lời thoại
 
 > * **Interviewer:** Ok bà, tui bắt đầu nha. Bà giới thiệu một chút về bà được hông?
 > * **P03:** Ờ, tui là nữ, năm nay 28 tuổi. Bình thường cũng hay đi chơi với hội bạn, rảnh là rủ nhau đi thôi.
@@ -57,3 +43,9 @@
 > * **Interviewer:** À ok. Còn chuyện gì về tiền trong chuyến đó mà tui chưa hỏi tới hông?
 > * **P03:** Chắc là hết rồi. Đi chơi thì vui, chỉ có lúc về ngồi mò lại cái group chat là oải thôi á.
 > * **Interviewer:** Ok, vậy là xong rồi á. Tui cảm ơn bà nhiều nha.
+
+## Tài liệu tham chiếu
+
+**Hình 1.** Bảng tổng kết chi tiêu chuyến Đà Lạt (đã ẩn danh). Ô xám là người không tham gia khoản đó.
+
+![Bảng tổng kết chi tiêu chuyến Đà Lạt](attachments/P03-bang-chi-tieu.png)

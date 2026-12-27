@@ -37,7 +37,7 @@ Mỗi tuần của khoá học có một folder đánh số. Đọc theo thứ t
 | `CLAUDE.md` | Rules cho AI khi làm việc trong project (ngôn ngữ, cách cite source ID). |
 | `index.html` | Trang live của project. |
 | `00-foundation/` | Tuần 1. `product-draft.md` (sản phẩm, người dùng, job chính) và `data-rules.md` (dữ liệu nào thu thập, ai được xem gì). |
-| `01-discover/` | Tuần 2. Nguyên tắc, business question, research question, ghi chú phỏng vấn (`interviews/P01...`) và `insights.md` có source ID. |
+| `01-discover/` | Tuần 2. Nguyên tắc, research question (kèm business question), ghi chú phỏng vấn (`interviews/transcripts/P01...`) và `insights.md` có source ID. |
 | `02-research/` | Tuần 3. Persona, journey map (từ ứng tiền đến chốt tiền), opportunity và problem brief. |
 | `03-explore/` | Tuần 4. Các solution, hai concept (`concepts/`), quyết định chọn hướng và user flow 5 đến 7 màn hình. |
 | `04-prototype/` | Tuần 5. Design system tối thiểu, rules file cho AI và prototype chạy trên trình duyệt (`app/`). |

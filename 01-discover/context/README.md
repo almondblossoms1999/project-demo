@@ -1,7 +1,7 @@
 # context: đọc file này trước
 
 > Ngày tạo: 2026-12-19 · Người làm: Claude, theo yêu cầu của Tracey
-> Tổng hợp từ `README.md`, `CLAUDE.md`, `00-foundation/` và `01-discover/desk-research-chia-tien.md`. Folder này **không phải nguồn gốc**: khi có mâu thuẫn, nguồn gốc thắng (xem cột "Nguồn gốc" bên dưới).
+> Tổng hợp từ `README.md`, `CLAUDE.md`, `00-foundation/` và `01-discover/desk-research/desk-research-chia-tien.md`. Folder này **không phải nguồn gốc**: khi có mâu thuẫn, nguồn gốc thắng (xem cột "Nguồn gốc" bên dưới).
 
 ## Project này là gì (30 giây)
 
